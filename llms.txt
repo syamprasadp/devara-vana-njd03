@@ -1,0 +1,22 @@
+# Devara Vana Agro Estate (Project NJD-03)
+
+> Gated community of nine freehold agricultural homestead plots (about 9.8 guntas, ~10,600 sq ft each, just under a quarter acre) plus a shared community-hub plot at Devarayasettipura, Hullahalli Hobli, Nanjangud Taluk, Mysuru District, Karnataka, India, about 57 km from Mysuru on the Mysuru-Bandipur side of NH-766. Every plot has a vertical hydroponic garden, a 63-plant five-layer food forest grown on Subhash Palekar Natural Farming (SPNF) practices, a caretaker room and water storage. Resident caretaker families look after the plots. The hub has a 1,000-bird country-hen unit meant to help fund shared upkeep (a projection). No income is promised. Site languages: English (default), Kannada, Hindi.
+
+## Pages (English; Kannada under /kn/, Hindi under /hi/)
+- [index.html](https://www.your-domain.in/)
+- [why-devara-vana.html](https://www.your-domain.in/why-devara-vana.html)
+- [homesteads.html](https://www.your-domain.in/homesteads.html)
+- [hydroponics.html](https://www.your-domain.in/hydroponics.html)
+- [natural-farming.html](https://www.your-domain.in/natural-farming.html)
+- [harvest.html](https://www.your-domain.in/harvest.html)
+- [location.html](https://www.your-domain.in/location.html)
+- [buying-farmland-karnataka.html](https://www.your-domain.in/buying-farmland-karnataka.html)
+- [faq.html](https://www.your-domain.in/faq.html)
+- [contact.html](https://www.your-domain.in/contact.html)
+
+## Key facts
+- Plot size: about 9.8 guntas each (1 acre = 40 guntas; a quarter acre = 10 guntas).
+- Hydroponics: 12 units (Orchard Grove, Cottage Haven), 16 units (Full Homestead).
+- Farm-building limit: Karnataka Land Revenue Act s.95, about 10% of the holding.
+- NRIs, OCIs and foreign nationals cannot buy agricultural land in India (FEMA).
+- Pictures are AI-generated concept renders. Figures are targets, not guarantees.
